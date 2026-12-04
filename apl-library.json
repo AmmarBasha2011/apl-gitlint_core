@@ -1,0 +1,20 @@
+{
+  "name": "gitlint_core",
+  "package": "gitlint-core",
+  "version": "1.0.0",
+  "title": "مكتبة gitlint_core — مكتبة gitlint للغة APL للغة APL",
+  "description": "مكتبة gitlint للغة APL. كلمات عربية للغة APL تلف حزمة gitlint.",
+  "entry": "gitlint_core_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "gitlint-core"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "gitlint_core"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-gitlint_core"
+}
